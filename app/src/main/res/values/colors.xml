@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_base">#FF0B0E14</color>
+    <color name="glass_blue">#FF1B2A49</color>
+    <color name="glass_violet">#FF3B2A5E</color>
+    <color name="accent_freeze">#FF5AD2FF</color>
+    <color name="accent_ghost">#FFB38CFF</color>
+    <color name="accent_teleport">#FF4DFFB0</color>
+    <color name="accent_danger">#FFFF5A5F</color>
+</resources>

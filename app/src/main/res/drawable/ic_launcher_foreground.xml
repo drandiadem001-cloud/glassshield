@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer frosted glass shield silhouette -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:strokeColor="#805AD2FF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M54,23 L78,33 L74,59 C71,72 63,80 54,85 C45,80 37,72 34,59 L30,33 Z" />
+
+    <!-- Inner luminous crystal facet -->
+    <path
+        android:fillColor="#285AD2FF"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M54,30 L70,37 L67,56 C65,65 59.5,71.5 54,75.5 C48.5,71.5 43,65 41,56 L38,37 Z" />
+
+    <!-- Glowing cyan/violet core ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF5AD2FF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,42 A11,11 0 1,1 43,53" />
+
+    <!-- Core mint energy dot -->
+    <path
+        android:fillColor="#FF4DFFB0"
+        android:pathData="M54,49.5 A3.5,3.5 0 1,1 53.99,49.5 Z" />
+</vector>
